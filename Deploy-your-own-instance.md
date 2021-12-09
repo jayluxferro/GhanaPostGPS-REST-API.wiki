@@ -39,5 +39,4 @@ go mod vendor
 ```
     git push heroku master
 ```
-</details>
 <br/>
